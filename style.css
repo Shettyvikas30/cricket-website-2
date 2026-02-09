@@ -1,0 +1,179 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* TICKER */
+.ticker {
+    background: #c62828;
+    color: white;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.ticker-text {
+    display: inline-block;
+    padding: 10px 0;
+    font-weight: bold;
+    animation: tickerMove 15s linear infinite;
+}
+
+@keyframes tickerMove {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+}
+
+/* HEADER */
+header {
+    background: #0b6623;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAV */
+nav {
+    background: #222;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to right, #1d976c, #93f9b9);
+}
+
+.hero button {
+    padding: 10px 25px;
+    border: none;
+    background: #0b6623;
+    color: white;
+    cursor: pointer;
+}
+
+/* FEATURED */
+.featured, .side-info {
+    padding: 30px;
+    background: white;
+    margin: 10px;
+}
+
+/* PLAYERS */
+.players {
+    padding: 50px 0;
+    background: white;
+    text-align: center;
+}
+
+.slider {
+    overflow: hidden;
+    height: 460px;
+}
+
+.player-container {
+    display: flex;
+    width: calc(280px * 10);
+    animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+.player-card {
+    width: 280px;
+    height: 420px;
+    margin: 0 15px;
+    background: #e8f5e9;
+    padding: 15px;
+    border-radius: 12px;
+    flex-shrink: 0;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.player-card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.player-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* MATCHES */
+.matches {
+    padding: 40px;
+    background: #dff0ff;
+    text-align: center;
+}
+
+/* CONTACT */
+.contact {
+    padding: 40px;
+    background: white;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* 
+   RESPONSIVE DESIGN
+ */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .player-card {
+        width: 220px;
+        height: 380px;
+    }
+
+    .player-card img {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .ticker-text {
+        font-size: 13px;
+    }
+}
